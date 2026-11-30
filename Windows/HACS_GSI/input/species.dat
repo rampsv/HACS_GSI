@@ -1,0 +1,7 @@
+# species data (O, N2, O2, He, Ar, H, N, O_star)
+# no of species
+8
+# species mol. mass (kg)
+2.65e-26 4.65e-26 5.31e-26 6.65e-27 6.63e-26 1.67e-27 2.325e-26 2.65e-26
+# degree of freedom
+3 5 5 3 3 3 3 3
