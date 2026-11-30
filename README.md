@@ -1,6 +1,6 @@
 # HACS
 
-HACS computes free-molecular aerodynamic loads and surface heating on spacecraft in very low Earth orbit (VLEO) and low Earth orbit (LEO). This repository distributes two precompiled executables and their run instructions. **Prepro** converts a triangulated spacecraft mesh to HACS format. **GSI** runs the gas–surface interaction calculation for the specified geometry, freestream, attitude, and wall conditions.
+HACS computes free-molecular aerodynamic loads and surface heating on spacecraft in very low Earth orbit (VLEO) and low Earth orbit (LEO). This repository distributes two precompiled executables and their run instructions. **Prepro** converts a triangulated spacecraft fluent mesh (*.msh) to HACS (3d_hacs.surf) and SPARTA (3d_sparta.surf) format. **GSI** runs the gas–surface interaction calculation for the specified geometry, freestream, attitude, and wall conditions.
 
 HACS supports an analytical gas-kinetic (GK) solver and a test-particle Monte Carlo (MC) solver. The GK solver can use conventional bulk-flow visibility or thermally averaged molecular visibility (TAMV). The MC solver traces the first surface impact of sampled molecules. Both formulations use Maxwell or Cercignani–Lampis–Lord (CLL) scattering. Use HACS where the free-molecular assumption is appropriate for the local mean free path and the spacecraft length scale.
 
