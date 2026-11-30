@@ -1,0 +1,12 @@
+# HACS prepro input filename *.msh or *.cas or tec_*.dat
+Open_box.cas
+# Format fluent = 1 or tecplot = 2
+1
+# grids in 'mm' or 'cm' or 'm' 
+mm
+# Coordinate Transformation matrix
+1 0 0 0 1 0 0 0 1
+# MLI SURFACE Thickness factor
+0.01
+# Grid_Tec output (yes - 1 or no - 0)
+1
