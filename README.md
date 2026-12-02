@@ -74,3 +74,6 @@ For a first run, check that the output contains the requested altitude and attit
 When opening a GitHub issue, include the release tag, operating system and CPU architecture, executable name, command, relevant log lines, and a shareable case that reproduces the issue if available.
 
 When reporting results obtained with HACS, cite the release tag you used and the associated HACS paper or DOI listed in the release notes when available.
+
+1. Vignesh Ram Petha Sethuraman, Yosheph Yang, Hojun You, Jae Gang Kim, "An improved analytical method for rarefied aerothermodynamics on a complex geometry in free-molecular flows", Aerospace Science and Technology, Volume 155, Part 2, 2024, 109644, ISSN 1270-9638, https://doi.org/10.1016/j.ast.2024.109644.
+2. Vignesh Ram Petha Sethuraman and Kexin Wu and Ajith Kumar S, "Rarefied Aerodynamics of Complex Satellites: A Unified Gas-Kinetic and Monte Carlo Framework", arXiv, physics.flu-dyn, 2611.41043, https://arxiv.org/abs/2611.41043. 
